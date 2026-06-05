@@ -1,0 +1,148 @@
+{
+  "name": "ai-core",
+  "version": "0.1.0",
+  "description": "Centralized AI registry for reusable AI assets across coding agents.",
+  "schemaVersion": 1,
+  "platforms": {
+    "claude": {
+      "displayName": "Claude Code",
+      "rootDir": ".claude",
+      "skillPath": ".claude/skills/**/SKILL.md",
+      "instructionPath": ".claude/instructions/**.md",
+      "agentPath": ".claude/agents/**.md",
+      "mcpPath": ".vscode/mcp.json"
+    },
+    "copilot": {
+      "displayName": "GitHub Copilot",
+      "rootDir": ".github",
+      "skillPath": ".github/skills/**/SKILL.md",
+      "instructionPath": ".github/instructions/**.instructions.md",
+      "agentPath": ".github/agents/**.agent.md",
+      "mcpPath": ".vscode/mcp.json"
+    }
+  },
+  "skills": {
+    "code-review": {
+      "filePath": "/registry/skills/code-review/SKILL.md",
+      "description": "Review code changes for quality, security, performance, and adherence to React Native project conventions."
+    },
+    "debug-issue": {
+      "filePath": "/registry/skills/debug-issue/SKILL.md",
+      "description": "Systematically diagnose and fix bugs in the mobile React Native app."
+    },
+    "generate-docs": {
+      "filePath": "/registry/skills/generate-docs/SKILL.md",
+      "description": "Generate or update documentation for screens, components, services, or Redux modules."
+    },
+    "jira-implement-plan": {
+      "filePath": "/registry/skills/jira-implement-plan/SKILL.md",
+      "description": "Fetch a Jira ticket, surface its dev implementation plan, and execute the code changes after user approval."
+    },
+    "jira-implementation-plan": {
+      "filePath": "/registry/skills/jira-implementation-plan/SKILL.md",
+      "description": "Analyze a Jira ticket end-to-end and post a formatted dev implementation plan as a ticket comment."
+    },
+    "refactor-code": {
+      "filePath": "/registry/skills/refactor-code/SKILL.md",
+      "description": "Refactor existing code to improve readability, reduce duplication, or align with project conventions — without changing behavior."
+    },
+    "write-tests": {
+      "filePath": "/registry/skills/write-tests/SKILL.md",
+      "description": "Generate Jest + React Testing Library tests for screens, components, hooks, thunks, and utilities."
+    }
+  },
+  "instructions": {
+    "code-review": {
+      "filePath": "/registry/instructions/code-review.instructions.md",
+      "description": "Code review standards — review priorities, checklists, and comment conventions."
+    },
+    "documentation": {
+      "filePath": "/registry/instructions/documentation.instructions.md",
+      "description": "Documentation standards — inline comments, READMEs, and component documentation."
+    },
+    "performance": {
+      "filePath": "/registry/instructions/performance.instructions.md",
+      "description": "Performance guidelines — rendering, list performance, memory management, and bundle size."
+    },
+    "security": {
+      "filePath": "/registry/instructions/security.instructions.md",
+      "description": "Security guidelines — OWASP mobile risks, credential handling, API security, and secure storage."
+    },
+    "testing": {
+      "filePath": "/registry/instructions/testing.instructions.md",
+      "description": "Testing standards — Jest + React Testing Library conventions, mocking patterns, and test organization."
+    },
+    "design-system-mcp": {
+      "filePath": "/registry/instructions/design-system-mcp.instructions.md",
+      "description": "design system mcp instructions"
+    }
+  },
+  "agents": {
+    "architect": {
+      "filePath": "/registry/agents/architect.agent.md",
+      "description": "Architecture advisor — analyzes design decisions, proposes architectural changes, reviews module boundaries."
+    },
+    "debugger": {
+      "filePath": "/registry/agents/debugger.agent.md",
+      "description": "Debugger agent — reproduces issues, traces root causes, implements fixes, and verifies with tests."
+    },
+    "reviewer": {
+      "filePath": "/registry/agents/reviewer.agent.md",
+      "description": "Code reviewer agent — quality, security, performance, testing, and convention adherence."
+    },
+    "software-engineer": {
+      "filePath": "/registry/agents/software-engineer.agent.md",
+      "description": "Expert React Native software engineer — implements features, fixes bugs, writes tests, follows project conventions."
+    }
+  },
+  "mcps": {
+    "design-system": {
+      "filePath": "/registry/mcps/design-system.json",
+      "description": "MCP exposing design system tokens and components."
+    }
+  },
+  "bundles": {
+    "frontend": {
+      "description": "Frontend engineer starter pack — React Native conventions, Redux, screens, testing, and the software-engineer agent.",
+      "files": {
+        "skills": ["write-tests", "refactor-code", "debug-issue"],
+        "instructions": ["testing"],
+        "agents": ["software-engineer"]
+      }
+    },
+    "review": {
+      "description": "Code review pack — review skill, review instructions, and the reviewer agent.",
+      "files": {
+        "skills": ["code-review"],
+        "instructions": ["code-review", "security", "performance"],
+        "agents": ["reviewer"]
+      }
+    },
+    "jira": {
+      "description": "Jira workflow pack — analyze tickets and execute their implementation plans.",
+      "files": {
+        "skills": ["jira-implementation-plan", "jira-implement-plan"]
+      }
+    },
+    "docs": {
+      "description": "Documentation pack — docs skill plus documentation conventions.",
+      "files": {
+        "skills": ["generate-docs"],
+        "instructions": ["documentation"]
+      }
+    },
+    "design": {
+      "description": "Design system integration pack.",
+      "files": {
+        "mcps": ["design-system"]
+      }
+    },
+    "design-system": {
+      "description": "design-system",
+      "files": {
+        "instructions": ["design-system-mcp"],
+        "mcps": ["design-system"]
+      }
+    }
+  }
+}

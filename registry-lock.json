@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "skills": {
+    "code-review": {
+      "version": "1.0.1",
+      "checksum": "0b8162e18cde42de0a64d9568c176716de2877a27740689586ba9f44454690c7"
+    },
+    "debug-issue": {
+      "version": "1.0.1",
+      "checksum": "489d60ac63e45bac8f5e00f28226c26c29f97b66c5e92d6fc136b86f928f1b44"
+    },
+    "generate-docs": {
+      "version": "1.0.1",
+      "checksum": "74609c78375ebf3c96a377fc3cf33f0428701f15123ccb3998ff149079a1a31a"
+    },
+    "jira-implement-plan": {
+      "version": "1.0.1",
+      "checksum": "e901ad9c058311f56a0c0c6982f49728cd70698b0ca4f46cb98615b1d6aa3048"
+    },
+    "jira-implementation-plan": {
+      "version": "1.0.5",
+      "checksum": "32d5230a1118b2a7f82d97350242497b0b4a2692e65aaccdc196be3f5e5d7502"
+    },
+    "refactor-code": {
+      "version": "1.0.1",
+      "checksum": "588bb6ee871988d43bb9e2e99d3a06a62545233b4789144c4cefee136570d342"
+    },
+    "write-tests": {
+      "version": "1.0.1",
+      "checksum": "30541db68f0da69e37cfc0d4c680ee4d1020f1bc48166944a5aef585fdedd923"
+    }
+  },
+  "instructions": {
+    "code-review": {
+      "version": "1.0.1",
+      "checksum": "c93672c4940bb9051cd03c6a74e1a5c7ffe812b0ab1450eb90ec19dbe361b74a"
+    },
+    "documentation": {
+      "version": "1.0.1",
+      "checksum": "3c3e62f2c782dfea3828aeeb54476cf0447d230599f9019b817c1e51b6434007"
+    },
+    "performance": {
+      "version": "1.0.1",
+      "checksum": "ddf6fca4bb0164452c006aae90b5693651fddca492ef70ffd6ccb15321e29973"
+    },
+    "security": {
+      "version": "1.0.1",
+      "checksum": "0ac95f18a92cc5fcefeb6e40fb204a4df7dc850ac405a642ea1d545e67cf1a34"
+    },
+    "testing": {
+      "version": "1.0.1",
+      "checksum": "691f188de65316d78ac4638b76a960903072a88b937d7816ed06b6185b013d1d"
+    },
+    "design-system-mcp": {
+      "version": "1.0.2",
+      "checksum": "dde47a7f61010b53a0190e0ed5eb1f43b87c84686d6d542169663437fd4712b9"
+    }
+  },
+  "agents": {
+    "architect": {
+      "version": "1.0.1",
+      "checksum": "fa5e2fd4416d8cd57295bc0bf22280adc4eaff614a2e87ae90c911d7a0c835ff"
+    },
+    "debugger": {
+      "version": "1.0.1",
+      "checksum": "627a90eee26ea11bc1863495509dbe511bd22f9bac1efa1ee5f904d5fdac189f"
+    },
+    "reviewer": {
+      "version": "1.0.1",
+      "checksum": "ab16500f1ac1d68663cfd8ca98459b0365d6316c07f42bbacf6fa54d02677a71"
+    },
+    "software-engineer": {
+      "version": "1.0.3",
+      "checksum": "1d291d06df404c1c6a29dfd1c74f56b9b3f8e11cccd81e019ebc6fcfc50a4286"
+    }
+  },
+  "mcps": {
+    "design-system": {
+      "version": "1.0.1",
+      "checksum": "9c52765cc66d943d7676d926aa7c7eb1f1f034d9bfbea9b6ba46d102ab338167"
+    }
+  }
+}

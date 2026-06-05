@@ -1,0 +1,27 @@
+{
+  "name": "design-system",
+  "description": "MCP server exposing the organization's design system tokens, components, and Figma library references.",
+  "type": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@org/design-system-mcp"
+  ],
+  "env": {
+    "DESIGN_SYSTEM_API_URL": "${DESIGN_SYSTEM_API_URL}",
+    "DESIGN_SYSTEM_TOKEN": "${DESIGN_SYSTEM_TOKEN}"
+  },
+  "capabilities": {
+    "tools": [
+      "list_components",
+      "get_component",
+      "list_tokens",
+      "get_token",
+      "search_design_system"
+    ],
+    "resources": [
+      "design-system://components",
+      "design-system://tokens"
+    ]
+  }
+}
